@@ -19,7 +19,7 @@
             "open_issues": 14,
             "owner": "sqlmapproject",
             "repo": "sqlmap",
-            "stars": 39068,
+            "stars": 39074,
             "topics": [
               "api-security",
               "appsec",
@@ -52,11 +52,11 @@
             "id": 140457254,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T04:00:26Z",
+            "last_commit": "2026-11-29T02:49:37Z",
             "open_issues": 255,
             "owner": "owasp-amass",
             "repo": "amass",
-            "stars": 15569,
+            "stars": 15573,
             "topics": [
               "attack-surfaces",
               "dns",
@@ -91,7 +91,7 @@
             "open_issues": 27,
             "owner": "trustedsec",
             "repo": "social-engineer-toolkit",
-            "stars": 15526,
+            "stars": 15527,
             "topics": []
           },
           "first_seen": "2026-08-28T06:22:46.425Z"
@@ -112,7 +112,7 @@
             "open_issues": 98,
             "owner": "future-architect",
             "repo": "vuls",
-            "stars": 12371,
+            "stars": 12370,
             "topics": [
               "administrator",
               "cybersecurity",
@@ -154,7 +154,7 @@
             "open_issues": 44,
             "owner": "beefproject",
             "repo": "beef",
-            "stars": 11104,
+            "stars": 11101,
             "topics": []
           },
           "first_seen": "2026-08-28T06:22:46.425Z"
@@ -175,7 +175,7 @@
             "open_issues": 0,
             "owner": "sullo",
             "repo": "nikto",
-            "stars": 10889,
+            "stars": 10891,
             "topics": []
           },
           "first_seen": "2026-08-28T06:22:46.425Z"
@@ -196,7 +196,7 @@
             "open_issues": 6,
             "owner": "wpscanteam",
             "repo": "wpscan",
-            "stars": 9871,
+            "stars": 9874,
             "topics": [
               "hacking-tool",
               "scan",
@@ -226,7 +226,7 @@
             "open_issues": 55,
             "owner": "urbanadventurer",
             "repo": "WhatWeb",
-            "stars": 7030,
+            "stars": 7032,
             "topics": [
               "application-security",
               "appsec",
@@ -264,7 +264,7 @@
             "id": 32572504,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T15:56:44Z",
+            "last_commit": "2026-11-28T06:40:00Z",
             "open_issues": 0,
             "owner": "commixproject",
             "repo": "commix",
@@ -414,7 +414,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-14T04:16:55Z",
-            "open_issues": 119,
+            "open_issues": 127,
             "owner": "owtf",
             "repo": "owtf",
             "stars": 1972,
@@ -471,7 +471,7 @@
             "open_issues": 6,
             "owner": "ASCIT31",
             "repo": "Dark-Moon",
-            "stars": 1318,
+            "stars": 1319,
             "topics": [
               "active-directory",
               "ai-penetration-testing",
@@ -565,11 +565,11 @@
             "id": 1113893223,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-21T16:38:06Z",
+            "last_commit": "2026-11-28T17:24:03Z",
             "open_issues": 4,
             "owner": "BlessedRebuS",
             "repo": "Krawl",
-            "stars": 843,
+            "stars": 842,
             "topics": [
               "ai",
               "ai-security",
@@ -783,7 +783,7 @@
             "open_issues": 2,
             "owner": "MarkCyber",
             "repo": "BadUSB",
-            "stars": 414,
+            "stars": 415,
             "topics": []
           },
           "first_seen": "2026-08-28T06:22:46.425Z"
@@ -819,6 +819,36 @@
         },
         {
           "node_type": "item",
+          "title": "BugTraceAI/BugTraceAI",
+          "description": "BugTraceAI is an open-source multi-agent platform for authorized web application security testing with validation, evidence capture, and reporting.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Open-source, self-hosted web pentesting suite with agentic scanning, analyst tools, API testing, model checkpoints and MCP integrations.",
+            "homepage": "https://bugtraceai.com",
+            "id": 1155740228,
+            "language": "Shell",
+            "license": "Apache-2.0",
+            "last_commit": "2026-10-19T10:29:25Z",
+            "open_issues": 1,
+            "owner": "BugTraceAI",
+            "repo": "BugTraceAI",
+            "stars": 381,
+            "topics": [
+              "ai-agents",
+              "api-security",
+              "bug-bounty",
+              "model-context-protocol",
+              "penetration-testing",
+              "security-testing",
+              "self-hosted",
+              "web-security"
+            ]
+          },
+          "first_seen": "2026-09-05T00:24:57.331Z"
+        },
+        {
+          "node_type": "item",
           "title": "PalindromeLabs/STEWS",
           "description": "Tool suite for WebSocket discovery, fingerprinting, and vulnerability detection",
           "children": [],
@@ -846,36 +876,6 @@
             ]
           },
           "first_seen": "2026-08-28T06:22:46.425Z"
-        },
-        {
-          "node_type": "item",
-          "title": "BugTraceAI/BugTraceAI",
-          "description": "BugTraceAI is an open-source multi-agent platform for authorized web application security testing with validation, evidence capture, and reporting.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Open-source, self-hosted web pentesting suite with agentic scanning, analyst tools, API testing, model checkpoints and MCP integrations.",
-            "homepage": "https://bugtraceai.com",
-            "id": 1155740228,
-            "language": "Shell",
-            "license": "Apache-2.0",
-            "last_commit": "2026-10-19T10:29:25Z",
-            "open_issues": 1,
-            "owner": "BugTraceAI",
-            "repo": "BugTraceAI",
-            "stars": 380,
-            "topics": [
-              "ai-agents",
-              "api-security",
-              "bug-bounty",
-              "model-context-protocol",
-              "penetration-testing",
-              "security-testing",
-              "self-hosted",
-              "web-security"
-            ]
-          },
-          "first_seen": "2026-09-05T00:24:57.331Z"
         },
         {
           "node_type": "item",
@@ -970,11 +970,11 @@
             "id": 376344041,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-19T16:09:16Z",
+            "last_commit": "2026-11-28T10:48:04Z",
             "open_issues": 1,
             "owner": "DenisPodgurskii",
             "repo": "pentestkit",
-            "stars": 263,
+            "stars": 264,
             "topics": [
               "command-injection-attack",
               "commandinjection",
@@ -1605,10 +1605,10 @@
             "language": "Rust",
             "license": "GPL-3.0",
             "last_commit": "2026-11-04T09:29:27Z",
-            "open_issues": 21,
+            "open_issues": 20,
             "owner": "bee-san",
             "repo": "RustScan",
-            "stars": 20844,
+            "stars": 20851,
             "topics": [
               "docker",
               "hacking",
@@ -1641,7 +1641,7 @@
             "open_issues": 890,
             "owner": "zaproxy",
             "repo": "zaproxy",
-            "stars": 16299,
+            "stars": 16314,
             "topics": [
               "appsec",
               "dast",
@@ -1730,7 +1730,7 @@
             "open_issues": 18,
             "owner": "RhinoSecurityLabs",
             "repo": "cloudgoat",
-            "stars": 3802,
+            "stars": 3804,
             "topics": []
           },
           "first_seen": "2026-08-28T06:22:46.425Z"
@@ -1879,7 +1879,7 @@
             "open_issues": 0,
             "owner": "momenbasel",
             "repo": "htb-writeups",
-            "stars": 324,
+            "stars": 326,
             "topics": [
               "active-directory",
               "cheatsheet",
@@ -2112,7 +2112,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:18:42.694Z",
+    "last_updated": "2026-11-29T03:19:23.561Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of web application security",
@@ -2121,7 +2121,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-10-29T01:57:45Z",
-      "open_issues": 30,
+      "open_issues": 31,
       "owner": "infoslack",
       "repo": "awesome-web-hacking",
       "stars": 7372,
